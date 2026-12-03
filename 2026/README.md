@@ -59,11 +59,11 @@ The numbers here are signups, not actual attendance.
 | February | State of JavaScript Survey; survey analysis **[Matthew Radcliffe]** |
 | March | **[NEED TALK]** | Job Search & Career Management; need recruiters. Someone from Torc: Taylor, Angelos, or Roxy. |
 | April | **Long (20-minutes) StirTrek** + Lightning Talks | Everyone has a 5-10 minute researched topic to present. StirTrek: Organizing, Speaker Selection, or more |
-| May | GitHub Copilot Workshop; rework ColumbusJS Website **[Doug Reeder]**: "General purpose model for LLM Completion" | |
+| May | GitHub Copilot Workshop | Rework ColumbusJS Website. **[Doug Reeder]**: "General purpose model for LLM Completion" | |
 | June | **[NEED TALK]** | Possible EDJE give-away. |
 | July | Watch party from (https://www.youtube.com/@cultrepo) | survey of 4-5 popular (online, May and June). |
 | August | CodeMash CFP Preparation | Speaker Workshop (someone from the CodeMash board); CodeMash-hype | 
-| September | GitHub Copilot Workshop | rework ColumbusJS Website **[BOB]**. |
+| September | GitHub Copilot Workshop | Rework ColumbusJS Website **[BOB]**. |
 | October | **[NEED TALK]** | State of JavaScript Survey (reminder). |
 | November | **[NEED TALK]** | Job Search & Career Management; need recruiters. State of JavaScript Survey (reminder). Include Torc: Taylor, Angelos, or Roxy. |
 | December | Meta | Remote. |
