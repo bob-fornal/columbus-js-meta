@@ -82,6 +82,7 @@ The numbers here are signups, not actual attendance.
 * Maybe Dwayne McDaniel (gamified security): [LinkedIn](https://www.linkedin.com/in/dwaynemcdaniel/). [site](https://dwayne-mcdaniel.com/games/whereisdwayne.html] [site](https://dwayne-mcdaniel.com/games/thelittlekey.html)
 * Maybe Matt Eland (Copilot).
 * Maybe Zack Lowery (Copilot).
+* Maybe Kasey Colian.
 * StirTrek Board as Speaker (StirTrek-hype)
 
 ### Lightning Talks
