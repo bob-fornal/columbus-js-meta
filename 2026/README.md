@@ -23,7 +23,7 @@
 
 Below are ColumbusJS meeting records from the organization's [event archive](https://github.com/columbusjs/columbusjs.github.io/tree/main/_posts).
 
-| Date | Count | Link |
+| Date | Count (signed up / actual) | Link |
 |---|---:|---|
 | 2026-02-04 | 19 | [GIS and Software Programming](https://www.meetup.com/columbusjs/events/311380534/) |
 | 2026-03-04 | 18 | [Job Search & Career Management Tooling](https://www.meetup.com/columbusjs/events/312298281/) |
@@ -36,7 +36,7 @@ Below are ColumbusJS meeting records from the organization's [event archive](htt
 | 2026-10-07 | 5 | [GitHub Dev Days \| Columbus](https://www.meetup.com/columbusjs/events/315988673/) |
 | 2026-10-21 | 13 | [VS Code Documentary Watch Party](https://www.meetup.com/columbusjs/events/316418594/) |
 | 2026-11-04 | 15 | [Job Search & Career Management Tooling](https://www.meetup.com/columbusjs/events/314149951/) |
-| 2026-12-02 | 2 | [META: Review & Plan](https://www.meetup.com/columbusjs/events/317302820/) |
+| 2026-12-02 | 4 / 3 | [META: Review & Plan](https://www.meetup.com/columbusjs/events/317302820/) |
 
 The numbers here are signups, not actual attendance.
 
