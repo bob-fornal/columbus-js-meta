@@ -14,6 +14,7 @@
 
 ### (Action) LinkedIn
 
+* More active posting about events on ColumbusJS Discord.
 * Remind people to follow speakers on social media!
 * Tagging Speakers and Recruiters in attendance.
 * Reposting, Commenting, Liking the post (maybe add link to the posts on meetup.com and eventually the columbusjs.org site).
